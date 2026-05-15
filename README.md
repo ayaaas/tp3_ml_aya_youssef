@@ -98,3 +98,7 @@ Le notebook Jupyter contient l'intégralité du code de recherche, les graphique
 *   `Analyse_Reussite_Etudiante.ipynb` : Analyse exploratoire, clustering et modélisation.
 *   `ml_platform/` : Application Flask (Frontend & Backend).
 *   `student-mat.csv` / `student-por.csv` : Jeux de données originaux (UCI Repository).
+
+---
+*Authored by Youssef Fellah.*
+*Developed for the Engineering Cycle - Mundiapolis University.*
